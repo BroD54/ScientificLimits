@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-Powered Surveillance State — Brody Wingrove</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<div class="breaking-news-bar">
+  <div class="breaking-label">
+    <div class="blink-dot"></div>
+    BREAKING
+  </div>
+  <div class="ticker-wrapper">
+    <div class="ticker-track">
+      <span class="ticker-item">Pentagon declares American AI company a "supply chain risk" after refusal to enable mass domestic surveillance</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">OpenAI signs $200M Pentagon contract within hours of Anthropic blacklisting</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">Senior OpenAI executive resigns in protest over Pentagon surveillance deal</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">Claude overtakes ChatGPT on Apple App Store as users abandon OpenAI</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">ACLU warns AI surveillance tools already deployed against US citizens without warrants</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">Palantir ELITE app assigns "confidence scores" to deportation targets — no warrant required</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">Pentagon declares American AI company a "supply chain risk" after refusal to enable mass domestic surveillance</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">OpenAI signs $200M Pentagon contract within hours of Anthropic blacklisting</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">Senior OpenAI executive resigns in protest over Pentagon surveillance deal</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">Claude overtakes ChatGPT on Apple App Store as users abandon OpenAI</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">ACLU warns AI surveillance tools already deployed against US citizens without warrants</span>
+      <span class="ticker-sep">◆</span>
+      <span class="ticker-item">Palantir ELITE app assigns "confidence scores" to deportation targets — no warrant required</span>
+      <span class="ticker-sep">◆</span>
+    </div>
+  </div>
+</div>
+
+<div class="masthead">
+  <div class="masthead-label">&nbsp; Surveillance &nbsp;·&nbsp; Civil Liberties &nbsp;·&nbsp; Artificial Intelligence</div>
+  <h1>AI-Powered <span>Surveillance</span> State</h1>
+  <div class="masthead-rule"></div>
+  <div class="byline">By Brody Wingrove&nbsp;·&nbsp; March 29 2026</div>
+    <div class="matrix-console" id="matrix-console"></div>
+
+</div>
+
+<div class="container">
+
+  <div class="section-header fade-in" data-num="Introduction">
+    <h2>Pentagon vs. Anthropic</h2>
+  </div>
+
+  <p class="fade-in">In March 2026, the Pentagon declared Anthropic a "supply chain risk" (Metz). This is a dramatic and unprecedented decision by the United States government. Anthropic is an American artificial intelligence company known for its development of Claude.</p>
+
+  <p class="fade-in">The designation of "supply chain risk" has never been applied to an American company before. It has historically been applied to foreign companies for security concerns. One such example is Huawei, a Chinese corporation known for its production of consumer electronics and electric vehicle autonomous driving systems. US officials claim Huawei's networking equipment could be used for Chinese espionage.</p>
+
+  <p class="fade-in">This assault on Anthropic occurred after it refused to allow its AI models to be used for mass domestic surveillance and fully autonomous weapons. AI has transformed mass surveillance and predictive policing from theoretical threats into current realities. The US government's willingness to punish companies that resist reveals an urgent need for legal limits before our civil liberties are lost.</p>
+
+  <div class="section-header fade-in" data-num="Section I">
+    <h2>Mass Surveillance at Unprecedented Scale</h2>
+  </div>
+
+  <p class="fade-in">In defense of the company's move, Dario Amodei, co-founder of Anthropic, listed mass domestic surveillance as a top concern. Amodei explained, "under current law, the government can purchase detailed records of Americans' movements, web browsing, and associations from public sources without obtaining a warrant" (Amodei). This has always been a massive issue that has unfortunately gone unnoticed by many Americans.</p>
+
+  <p class="fade-in">But with advances in AI technology, this data can be used maliciously at unprecedented scale. Amodei continues, "powerful AI makes it possible to assemble this scattered, individually innocuous data into a comprehensive picture of any person's life—automatically and at a massive scale" (Amodei). AI-driven surveillance automation removes hurdles the government previously encountered, such as the number of employees it has. The AI now handles the grunt work.</p>
+
+  <div class="pull-quote fade-in">
+    <p>The government is capable of warrantless tracking of drivers, automatic license plate reading, social media surveillance, surveillance cameras, and facial recognition technology — all of which point toward a dystopian, authoritarian future.</p>
+  </div>
+
+  <p class="fade-in">This is not a hypothetical future. According to the ACLU of Massachusetts, surveillance company Palantir has created an app deployed by ICE called ELITE. <span class="elite-trigger" onclick="openDossier()">This app populates a map with deportation targets and gives a confidence score on that person's current address.</span> (Epstein). This is an automatic, warrantless process that is already in action.
+  <span class="elite-hint">▶ Click the highlighted sentence above to see what ELITE actually shows agents</span>
+  </p>
+
+  <div class="algorithm-moment fade-in" id="algo-block">
+    <span class="algo-line" id="algo-1">No judge approved it.</span>
+    <span class="algo-line" id="algo-2">No warrant was issued.</span>
+    <span class="algo-final" id="algo-3">The <em>algorithm</em> decided.</span>
+  </div>
+
+  <div class="section-header fade-in" data-num="Section II">
+    <h2>Predictive Policing Algorithms</h2>
+  </div>
+
+  <p class="fade-in">AI-powered surveillance also decides who to watch more closely. Predictive policing uses algorithms to predict and prevent potential future crimes. Proponents argue that these systems remove human bias from policing. But according to the Brennan Center for Justice, algorithms that rely on historical crime data do not remove bias, they reproduce it. Police departments have long over-policed communities of color, so the data fed into these systems is already skewed and will continue this pattern of injustice (Lau).</p>
+
+  <p class="fade-in">The consequences are devastating. According to the Brennan Center, "facial recognition technology is notoriously bad at identifying the faces of people of color: Black individuals account for at least eight out of ten people wrongfully arrested based on faulty matches" (Dyson and Levinson-Waldman). This harmful, irresponsible use of AI facial technology is directly hurting innocent people.</p>
+
+  <p class="fade-in">But how does this cycle of bias continue? The following video breaks it down:</p>
+
+  <div class="video-block fade-in">
+    <iframe src="https://www.youtube.com/embed/ZU_o87c08l4" allowfullscreen title="Does Predictive Policing Enforce Racial Bias? — Context"></iframe>
+    <div class="video-caption">▶ &nbsp; "Does Predictive Policing Enforce Racial Bias?" — Context (YouTube, 2020)</div>
+  </div>
+
+  <p class="fade-in">In "Does Predictive Policing Enforce Racial Bias?", the channel Context examines how these systems create a self-fulfilling prophecy. Over-policed communities receive more surveillance, generating more arrests, which feeds back into the algorithm as confirmation of criminality. The bias is baked into the foundation of the algorithm itself.</p>
+
+  <div class="section-header fade-in" data-num="Section III">
+    <h2>The Government is Actively Resisting Ethical Limits</h2>
+  </div>
+
+  <p class="fade-in">The Pentagon wanted unrestricted access to Claude for any lawful use. Anthropic refused to remove two guardrails: a prohibition of mass domestic surveillance and fully autonomous weapons without human oversight. Being labeled as a "supply chain risk" prohibits all Department of War contractors and subcontractors from using Anthropic products. Many other major software companies are also government contractors, such as Google, who has an ownership stake in Anthropic.</p>
+
+  <p class="fade-in">Within hours, OpenAI swooped in and cut a deal with the Department of War. CEO Sam Altman signed a $200 million Pentagon contract, claiming to have kept the same guardrails Anthropic demanded (Brewster). Backlash was immediate. A senior OpenAI executive resigned in protest. Critics pointed out the fundamental difference in demands: Anthropic demanded explicit written prohibitions, while OpenAI simply asked the public to trust that the government would follow existing law. These are the very laws that the government itself writes and enforces.</p>
+
+  <div class="verdict fade-in">
+    <p>The government may not even have the legal power to enforce the supply chain designation — but with it, a clear message was sent: <strong>resistance will be punished.</strong></p>
+  </div>
+
+  <div class="section-header fade-in" data-num="Solutions">
+    <h2>What Now?</h2>
+  </div>
+
+  <p class="fade-in">The picture painted above is alarming. But it is not hopeless. The infrastructure of AI-powered surveillance is being built as we speak, meaning the window to act is still open. Here is where we start:</p>
+
+  <ol class="solutions-list">
+    <li class="fade-in">
+      <span class="solution-num">Solution 01</span>
+      <span class="solution-title">Vote With Your Wallet</span>
+      Consumers have more power than they realize. When OpenAI signed its Pentagon deal, users responded immediately, abandoning ChatGPT and driving Claude to the top of Apple's App Store within 48 hours. Continuing to support companies that draw ethical lines, and withdrawing support from those that don't, sends a message that capitulating to government pressure will not be tolerated. Anthropic held its ground because it believed ethics mattered more than profit. That deserves to be rewarded.
+    </li>
+    <li class="fade-in">
+      <span class="solution-num">Solution 02</span>
+      <span class="solution-title">Demand Human Oversight in AI-Assisted Law Enforcement</span>
+      No algorithm should have the final say on who gets arrested, surveilled, or flagged as a threat. Legislation requiring mandatory human review of all AI-assisted law enforcement decisions is critical to creating checks on systems we have already seen fail. Several states have already begun exploring this legislation. In Massachusetts, bills like H.1946 and S.1053 are already pushing for exactly these kinds of guardrails on facial recognition and video surveillance technology (Epstein). The federal government must follow.
+    </li>
+    <li class="fade-in">
+      <span class="solution-num">Solution 03</span>
+      <span class="solution-title">Close the Warrant Loophole on Government Data Purchasing</span>
+      As Dario Amodei warned, the government currently purchases detailed records on Americans without a warrant. This is only allowed because buying data from brokers technically falls outside Fourth Amendment protections. Congress must update this framework. If the government cannot obtain this data through a warrant, it should not be able to obtain it through a credit card.
+    </li>
+  </ol>
+
+  <div class="conclusion fade-in">
+    <div class="conclusion-header">Now or Never</div>
+    <p>Anthropic drew a line. The government responded with dramatic and alarming force. We have seen this situation play out before. Nuclear weapons. Leaded gasoline. Moments where science has outpaced our ethical frameworks have come and gone throughout history.</p>
+    <div class="final-question fade-in">
+      The question is not whether AI surveillance is coming.<br><br>
+      It is whether we will demand limits <span>before it is too late.</span>
+    </div>
+  </div>
+
+  <div class="works-cited fade-in">
+    <h3>Works Cited</h3>
+    <p>Amodei, Dario. "Statement from Dario Amodei on Our Discussions with the Department of War." <em>Anthropic</em>, 26 Feb. 2026, www.anthropic.com/news/statement-department-of-war.</p>
+    <p>Brewster, Thomas. "OpenAI Blurs Its Mass Surveillance Red Line With New Pentagon Contract." <em>Forbes</em>, 3 Mar. 2026, www.forbes.com/sites/thomasbrewster/2026/03/03/openai-anthropic-ai-mass-surveillance-pentagon-red-lines/.</p>
+    <p>Context. "Does Predictive Policing Enforce Racial Bias?" <em>YouTube</em>, 27 Aug. 2020, www.youtube.com/watch?v=ZU_o87c08l4.</p>
+    <p>Dyson, Ivey, and Rachel Levinson-Waldman. "The Dangers of Unregulated AI in Policing." <em>Brennan Center for Justice</em>, 20 Nov. 2025, www.brennancenter.org/our-work/research-reports/dangers-unregulated-ai-policing.</p>
+    <p>Epstein, Gideon. "AI-Powered Surveillance Is Turning the United States into a Digital Police State. Now Is the Time to Stop It." <em>ACLU of Massachusetts</em>, 12 Feb. 2026, www.aclum.org/publications/ai-powered-surveillance-is-turning-the-united-states-into-a-digital-police-state-now-is-the-time-to-stop-it/.</p>
+    <p>Lau, Tim. "Predictive Policing Explained." <em>Brennan Center for Justice</em>, 1 Apr. 2020, www.brennancenter.org/our-work/research-reports/predictive-policing-explained.</p>
+    <p>Metz, Cade. "A Guide to the Pentagon's Dance with Anthropic and OpenAI." <em>The New York Times</em>, 7 Mar. 2026, www.nytimes.com/2026/03/07/technology/anthropic-openai-pentagon-dario-amodei-sam-altman.html.</p>
+  </div>
+
+</div>
+
+<!-- ELITE DOSSIER MODAL -->
+<div class="dossier-overlay" id="dossier-overlay" onclick="handleOverlayClick(event)">
+  <div class="dossier-card">
+    <div class="dossier-header">
+      <span>ELITE // ICE Enforcement Interface</span>
+      <div class="dossier-live"><div class="dossier-live-dot"></div> LIVE</div>
+    </div>
+    <div class="dossier-body">
+      <div class="dossier-row">
+        <span class="dossier-label">Target ID</span>
+        <span class="dossier-value">#ICE-2026-04471</span>
+      </div>
+      <div class="dossier-row">
+        <span class="dossier-label">Name</span>
+        <span class="dossier-value">[ REDACTED ]</span>
+      </div>
+      <div class="dossier-row">
+        <span class="dossier-label">Last Known Location</span>
+        <span class="dossier-value">Boulder, CO 80309<br>Flagged via license plate reader<br>03/14/2026 · 07:42 AM</span>
+      </div>
+      <div class="dossier-row">
+        <span class="dossier-label">Data Sources</span>
+        <span class="dossier-value">Cell location · LPR network · Social media · Purchase records · Browser history</span>
+      </div>
+      <div class="dossier-row">
+        <span class="dossier-label">Warrant Obtained</span>
+        <span class="dossier-value danger">NONE — data broker purchase</span>
+      </div>
+    </div>
+    <div class="conf-section">
+      <div class="conf-label">
+        <span>Address Confidence Score</span>
+        <span class="conf-score">87%</span>
+      </div>
+      <div class="conf-track">
+        <div class="conf-fill" id="conf-fill"></div>
+      </div>
+    </div>
+    <div class="dossier-footer">
+      <span class="no-warrant">⚠ No judicial oversight required</span>
+      <button class="dossier-close" onclick="closeDossier()">[ CLOSE ]</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
